@@ -1,0 +1,13 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"bs-categorycheck-extension-description": "مضمون محفوظ تھیوݨ توں پہلے مقرر زمرے دی جانچ کریندے",
+	"bs-categorycheck-insertcategory-no-category": "مہربانی کر تے مضمون کوں زمرہ مقرر کرو",
+	"bs-categorycheck-insertcategory-ignore-no-category": "نظرانداز کرو",
+	"bs-categorycheck-insertcategory-category-list": "درج ذیل زمرے مقرر ہن",
+	"bs-categorycheck-insertcategory-confirm-categories": "زمرے درست ہن",
+	"bs-categorycheck-nsm-label-categorycheck": "CategoryCheck"
+}
